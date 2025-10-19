@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "102219107225",
+    "firebase_url": "https://pzyakovenkoks2224120-default-rtdb.firebaseio.com",
+    "project_id": "pzyakovenkoks2224120",
+    "storage_bucket": "pzyakovenkoks2224120.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102219107225:android:c47197130dbd193fbea108",
+        "android_client_info": {
+          "package_name": "com.example.pzyakovenkoks2224120"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwgkQggih_vbnCwIy2UzFDdVms2-GYe6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102219107225:android:d21dbfec20345b9bbea108",
+        "android_client_info": {
+          "package_name": "com.example.pzyakovenkoks2224124"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwgkQggih_vbnCwIy2UzFDdVms2-GYe6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102219107225:android:fbcd2a796fcfb017bea108",
+        "android_client_info": {
+          "package_name": "com.example.pzyakovenkoks_222411"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwgkQggih_vbnCwIy2UzFDdVms2-GYe6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
